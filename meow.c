@@ -13,16 +13,17 @@ int main(void)
 }
     */
 
-   void meow(void) 
+   void meow(int n) 
    {
-    printf("Meow\n");
+       for (int i = 1; i < n; i++)
+        {
+            printf("Meow\n");
+        }   
    }
 
     int main (void) 
     {
-        for (int i = 1; i < 4; i++) 
-        {
-            meow();
-        }
+        
+        meow(4);
 
     }
